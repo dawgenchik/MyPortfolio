@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Name Is Dawgen!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <aside class="sidebar">
+        <div class="profile">
+            <img src="image/SS100073.JPG" alt="PhotoMy" class="profile-img">
+            <h1>Людмила</h1>
+            <p class="profession">Начинающий разработчик</p>
+        </div>
+        <div class="contact-info">
+            <h3>Контакты</h3>
+            <div class="contact-item">
+                <span>📧</span>
+                <span>dawg.lima03@mail.ru</span>
+            </div>
+            <div class="contact-item">
+                <span>📍</span>
+                <span>Красноярск</span>
+            </div>
+            <div class="contact-item">
+                <span>💼</span>
+                <span>Telegram: @dawgen26</span>
+            </div>
+        </div>
+
+        <div class="skills">
+            <h3>Навыки</h3>
+            <ul>
+                <li>HTML/CSS</li>
+                <li>JavaScript</li>
+                <li>Java</li>
+                <li>C# (немножко)</li>
+                <li>Web Development</li>
+                <li>Git</li>
+                <li>Немецкий язык(Mein Deutsch ist schlecht)</li>
+            </ul>
+        </div>
+
+        <div class="languages">
+            <h3>Языки</h3>
+            <ul>
+                <li>Русский родной</li>
+                <li>Английский базовый</li>
+                <li>Немецкий начинающий</li>
+            </ul>
+        </div>
+
+        <div class="hobbies">
+            <h3>Увлечения</h3>
+            <ul>
+                <li> Лепка из глины</li>
+                <li> Программирование</li>
+                <li> Рисование</li>
+            </ul>
+        </div>
+    </aside>
+
+    <div class="main-content">
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="#about">About me</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#video">Video</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section id="hero">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <h1>Сайт портфолио!</h1>
+                    <p>Всем привет, хочу с помощью сайта показать свои навыки и рассказать о себе!</p>
+                    <button onclick="location.href='#about'">Поехали!</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="about-container">
+                <div class="about-page active" id="page1">
+                    <div class="about-photo">
+                        <img src="image/ludmila.jpg" alt="Мое фото">
+                    </div>
+                    <h2>Что я могу рассказать о себе?</h2>
+                    <div class="arrow-indicator arrow-forward">
+                        <span></span>
+                        <div class="arrow">></div>
+                    </div>
+                </div>
+                <div class="about-page" id="page2">
+                    <div class="about-content">
+                        <h3>Подробнее обо мне</h3>
+                        <div class="about-text">
+                            <p><strong>Hello World!</strong> Я начинающий разработчик и очень горю этим! Хочу поделиться некоторыми вещами обо мне!</p>
+                            <div class="about-details">
+                                <div class="detail-item">
+                                    <span><strong>О себе:</strong> Привет, меня зовут людмила и я из Кемеровской области, совсем недавно переехала в Красноярск!</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span><strong>Учеба:</strong> Закончила СПО с красным дипломом на квалификацию программист-техник, получаю высшее образование в университете ТУСУР квалификация - инженер программист</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span><strong>Опыт работы:</strong> Опыт работы 2 года системным администратором, был опыт в разработке сайта для автошколы, также делаю дипломы на заказ по тематике создания приложений!</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span><strong>Желания:</strong> Готова к командировкам, обучению и переездам!</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="arrow-indicator arrow-back">
+                        <div class="arrow back">
+                            <</div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        <section id="skills" class="section ">
+            <h2>Хочу рассказать о своих качествах</h2>
+            <div class="skills-grid ">
+                <div class="skill-card ">
+                    <h3>Навыки</h3>
+                    <p>Разработка android приложений</p>
+                    <p>Работа с базами данных MySql, OpenServer</p>
+                    <p>Разработка веб-сайтов и приложений</p>
+                </div>
+                <div class="skill-card ">
+                    <h3>Обучаемость</h3>
+                    <p>Быстро обучаюсь новому, рада повышению квалификации, готова к комнадировкам</p>
+                </div>
+                <div class="skill-card ">
+                    <h3>Качества</h3>
+                    <p>Ответственная, целеустремленная, быстро обучаюсь</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="section ">
+            <h2>Мои проекты 2025</h2>
+            <div class="portfolio-grid ">
+                <div class="portfolio-item ">
+                    <h3>Сайт-портфолио</h3>
+                    <p>Этот сайт - мой первый проект, созданный с нуля</p>
+                    <p><strong>Технологии:</strong> HTML, CSS, JavaScript</p>
+                </div>
+                <div class="portfolio-item ">
+                    <h3>Будущий проект</h3>
+                    <p>Android планировщик</p>
+                    <p><strong>В разработке</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <section id="video" class="section ">
+            <div class="video-container ">
+                <div class="video-text ">
+                    <h2>Adventure Time!</h2>
+                    <p>It's my favorite cartoon</p>
+                </div>
+                <div class="video-wrapper ">
+                    <video controls width="650 ">
+                <source src="video\Adventure Time Ending Russian.mp4 " type="video/mp4 ">
+            </video>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section ">
+            <h2>Свяжитесь со мной</h2>
+            <div class="contact-links ">
+                <p style="color:#ffffff">Telegram: <a href="https://t.me/@dawgen26" target="_blank ">@dawgen26</a></p>
+                <p style="color:#ffffff">Мое резюме: <a href="https://disk.yandex.ru/i/kpIF1-slibZQyw " target="_blank ">Резюме</a></p>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2025 Dawgen</p>
+        </footer>
+        </div>
+
+        <script src="javascript.js "></script>
+</body>
+
+</html>
